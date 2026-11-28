@@ -1,0 +1,7 @@
+{
+  "title": "Shopping Cart Repair",
+  "difficulty": "Intermediate",
+  "description": "Diagnose and improve an existing shopping cart module.",
+  "initial_task": "Find why totals are wrong for multiple quantities and implement a robust fix.",
+  "changed_requirement": ""
+}
